@@ -1,0 +1,14 @@
+[
+  {"id":1,  "mode":"overture", "paper":"night", "focus":[0.52,0.49], "span":0.96, "drift":[-0.035,0.020]},
+  {"id":2,  "mode":"plate",    "paper":"ivory", "focus":[0.48,0.51], "span":0.92, "drift":[0.065,-0.018], "caption":"侧影  /  Profile", "phrases":[["多希望历史记得"],["那些","一事无成的人们"],["也在为这世界","燃烧一生"]]},
+  {"id":3,  "mode":"gate",     "paper":"blue",  "focus":[0.32,0.42], "span":0.74, "drift":[0.055,0.025], "caption":"金弧  /  Arc", "phrases":[["如果没有","插上翅膀"],["学着飞翔"],["怎么坠落在","那中央广场"]]},
+  {"id":4,  "mode":"plate",    "paper":"wine",  "focus":[0.62,0.51], "span":0.58, "drift":[-0.042,0.032], "caption":"叠影  /  Double", "phrases":[["有些事情","请你始终要相信"],["请相信你的美丽"],["曾经那么","以貌取人的我"],["一眼喜欢你"]]},
+  {"id":5,  "mode":"disc",     "paper":"mist",  "focus":[0.51,0.50], "span":0.97, "drift":[0.022,-0.022], "caption":"月面  /  Surface", "phrases":[["那便是我在想你"],["记忆怀抱时空"]]},
+  {"id":6,  "mode":"gate",     "paper":"blush", "focus":[0.60,0.54], "span":0.72, "drift":[-0.050,-0.026], "caption":"交叠  /  Overlap", "phrases":[["带你感受","另一个世界"],["才发现","他久违的勇敢"]]},
+  {"id":7,  "mode":"interlude","paper":"moss",  "focus":[0.28,0.34], "span":0.61, "drift":[0.042,0.047]},
+  {"id":8,  "mode":"plate",    "paper":"ivory", "focus":[0.36,0.68], "span":0.64, "drift":[0.050,-0.026], "caption":"弧光  /  Afterglow", "phrases":[["多善良的人","多壮美的疼"],["守愿望的城"]]},
+  {"id":9,  "mode":"gate",     "paper":"slate", "focus":[0.73,0.80], "span":0.62, "drift":[-0.054,0.022], "caption":"冷色  /  Blue", "phrases":[["我不是盲目","不知识趣"],["只是心气还仍有剩余","我觉得冷"]]},
+  {"id":10, "mode":"disc",     "paper":"plum",  "focus":[0.36,0.54], "span":0.71, "drift":[0.046,0.018], "caption":"远弧  /  Orbit", "phrases":[["让我灵魂","虽远无处行"],["写着","一声　一字　一句"]]},
+  {"id":11, "mode":"plate",    "paper":"linen", "focus":[0.70,0.84], "span":0.54, "drift":[-0.061,0.030], "caption":"笔触  /  Pigment", "phrases":[["将剩余生命","剩余热爱"],["剩余平静","当作永久"],["剩余精力　剩余钱财","剩的关系"],["暂作保留","所剩不多"]]},
+  {"id":12, "mode":"coda",     "paper":"night", "focus":[0.49,0.54], "span":0.90, "drift":[0.026,-0.025]}
+]

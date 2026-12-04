@@ -1,0 +1,14 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.glsl text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.frag text eol=lf
+*.json text eol=lf
+# Count all Markdown as source prose in GitHub Linguist, including README/docs.
+*.[mM][dD] text eol=lf linguist-language=Markdown linguist-detectable=true linguist-documentation=false linguist-vendored=false linguist-generated=false
+*.[mM][aA][rR][kK][dD][oO][wW][nN] text eol=lf linguist-language=Markdown linguist-detectable=true linguist-documentation=false linguist-vendored=false linguist-generated=false
+[rR][eE][aA][dD][mM][eE] text eol=lf linguist-language=Markdown linguist-detectable=true linguist-documentation=false linguist-vendored=false linguist-generated=false
