@@ -2,7 +2,7 @@
 
 Panta.Q 郭曲《愿终聚向远方》的非官方竖屏全专辑歌词 PV 制作工程。V5.4.1 按专辑顺序呈现 12 首作品，频谱由实际音轨驱动。AI 用于部分插图和 PV 制作，歌曲不是 AI 生成的。
 
-[![《愿终聚向远方》V5.4.1 封面](https://github.com/SomeVincentZyuMaths/pantaq-yuanfang-pv/releases/download/v5.4.1/cover-v5.4.1.jpg)](https://github.com/SomeVincentZyuMaths/pantaq-yuanfang-pv/releases/tag/v5.4.1)
+[![《愿终聚向远方》V5.4.1 封面](docs/images/cover-preview.jpg)](https://github.com/SomeVincentZyuMaths/pantaq-yuanfang-pv/releases/tag/v5.4.1)
 
 ## 成片下载
 
@@ -15,6 +15,32 @@ Panta.Q 郭曲《愿终聚向远方》的非官方竖屏全专辑歌词 PV 制�
 | `cover-v5.4.1.jpg` | 1920×1080 横版封面，沿用 PV 插图，可单独使用 |
 
 两支视频均为 1080×1920、60 fps。频谱是 16 Hz–23.5 kHz 的 100 个对数频带；P2 在手记展开后把频谱移到小封面右侧，正文和歌词各自保留阅读空间。
+
+## 成片实帧
+
+下图都截自 **P2 完整版**。12 首按专辑顺序展示，每组从左到右看，再往下读下一组。每格底部是该帧在正片中的时间码。
+
+### 01–03 · In-fishwarp ／ 一事无成的我们 ／ 中央广场
+
+![第 1–3 首：《In-fishwarp》《一事无成的我们》《中央广场》实帧](docs/images/p2-tracks-01-03.jpg)
+
+### 04–06 · 无耻混蛋 ／ 小地球 ／ 暧昧
+
+![第 4–6 首：《无耻混蛋》《小地球》《暧昧》实帧](docs/images/p2-tracks-04-06.jpg)
+
+### 07–09 · Green Symphony ／ 神圣 ／ 我觉得冷🥶
+
+![第 7–9 首：《Green Symphony》《神圣》《我觉得冷》实帧](docs/images/p2-tracks-07-09.jpg)
+
+### 10–12 · 虽远无处行 ／ 重构 ／ Out-愿终聚向远方
+
+![第 10–12 首：《虽远无处行》《重构》《Out-愿终聚向远方》实帧](docs/images/p2-tracks-10-12.jpg)
+
+### 大封面与手记布局对照
+
+上排是歌曲开场的大封面，下排是手记展开后的小封面与频谱。以第 2、7、12 首为例，手记和底部歌词各有独立空间。
+
+![三首曲目的两种频谱布局：大封面与手记实帧对照](docs/images/p2-layout-comparison.jpg)
 
 ## 逐曲风格与音乐标签
 
@@ -44,4 +70,4 @@ Panta.Q 郭曲《愿终聚向远方》的非官方竖屏全专辑歌词 PV 制�
 - **生成视频：** Python 依赖见 [`scripts/requirements.txt`](scripts/requirements.txt)。各版渲染参数、输入与输出见 [V5.1](scripts/v5.1/README-v5.1.md)、[V5.2](scripts/v5.2/README-v5.2.md)、[V5.3](scripts/v5.3/README-v5.3.md)、[V5.4.1 P2](scripts/v5.4.1/README-P2.md)。V5.4.1 的 P1 使用 [`spectrum.cjs`](scripts/v5.4.1/spectrum.cjs)，P2 使用 [`p2_full.py`](scripts/v5.4.1/p2_full.py)，封面使用 [`release_cover.py`](scripts/v5.4.1/release_cover.py)。
 - **与原版一致的重渲染**需要另备 `local-assets/` 中的插图和字体、`music/专辑简介.txt` 原文，以及脚本所需的早期中间成片和阅读时间表；只克隆仓库不会获得这些文件。核心渲染依赖 FFmpeg、Python 图像库及相关版本所列的 OpenGL/NVENC 环境。
 
-Git 只跟踪源代码、脚本、配置和文档；原始曲目、歌词文件、图片素材和渲染产物均单独管理。歌曲、歌词、手记与官方封面的相关权利归原权利人，本仓库不授予这些素材的二次使用许可。
+Git 跟踪源代码、脚本、配置、文档和少量 README 配图；原始曲目、歌词文件、制作素材和成片均单独管理。歌曲、歌词、手记与官方封面的相关权利归原权利人，本仓库不授予这些素材的二次使用许可。
