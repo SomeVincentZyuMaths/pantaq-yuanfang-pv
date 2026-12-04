@@ -1,20 +1,25 @@
 # 愿终聚向远方 · 月相手记 PV
 
-Panta.Q 郭曲《愿终聚向远方》的非官方竖屏全专辑歌词 PV 制作工程。V5.4.1 按专辑顺序呈现 12 首作品，频谱由实际音轨驱动。AI 用于部分插图和 PV 制作，歌曲不是 AI 生成的。
+Panta.Q 郭曲《愿终聚向远方》的非官方竖屏全专辑歌词 PV 制作工程。V5.4.2 按专辑顺序呈现 12 首作品，频谱由实际音轨驱动，并加入「展开光幕」双进度条。AI 用于部分插图和 PV 制作，歌曲不是 AI 生成的。
 
-[![《愿终聚向远方》V5.4.1 封面](docs/images/cover-preview.jpg)](https://github.com/SomeVincentZyuMaths/pantaq-yuanfang-pv/releases/tag/v5.4.1)
+## 在线观看
+
+[![在哔哩哔哩播放](docs/images/watch-on-bilibili.svg)](https://www.bilibili.com/video/BV1h7ktzXEPK)
+
+[![B 站播放实拍：左侧为竖屏 PV，右侧可切换 P1 两分钟样片与 P2 完整成片](docs/images/bilibili-playback-v5.4.2.png)](https://www.bilibili.com/video/BV1h7ktzXEPK)
 
 ## 成片下载
 
-[**V5.4.1 Release**](https://github.com/SomeVincentZyuMaths/pantaq-yuanfang-pv/releases/tag/v5.4.1) 包含以下三个文件，均不进入 Git 历史：
+[**V5.4.2 Release · ABi 展开光幕**](https://github.com/SomeVincentZyuMaths/pantaq-yuanfang-pv/releases/tag/v5.4.2) 收录四个文件，视频不进入 Git 历史：
 
 | 文件 | 内容 |
 |---|---|
-| `P1-preview-v5.4.1.mp4` | 两分钟纯试听，12 首各 10 秒，无专辑介绍和单曲手记 |
-| `P2-full-album-v5.4.1.mp4` | 完整专辑，47:14.97，含逐句渐显的创作手记 |
-| `cover-v5.4.1.jpg` | 1920×1080 横版封面，沿用 PV 插图，可单独使用 |
+| `P1-preview-v5.4.2.mp4` | 两分钟纯试听，12 首各 10 秒；进度显示为 `片段 ss / ss` |
+| `P2-full-album-v5.4.2.mp4` | 全专辑，47:14.97；含逐句渐显的创作手记与完整单曲进度 |
+| `cover-v5.4.2-4x3.jpg` | 1440×1080，首页推荐版 |
+| `cover-v5.4.2-16x9.jpg` | 1920×1080，个人空间版 |
 
-两支视频均为 1080×1920、60 fps。频谱是 16 Hz–23.5 kHz 的 100 个对数频带；P2 在手记展开后把频谱移到小封面右侧，正文和歌词各自保留阅读空间。
+两支视频均为 1080×1920、60 fps。频谱是 16 Hz–23.5 kHz 的 100 个对数频带；P2 在手记展开后把频谱移到小封面右侧，正文和歌词各自保留阅读空间。上一版仍可从 [V5.4.1 Release](https://github.com/SomeVincentZyuMaths/pantaq-yuanfang-pv/releases/tag/v5.4.1) 下载。
 
 ## 外挂歌词字幕 · SRT
 
