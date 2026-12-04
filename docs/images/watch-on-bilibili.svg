@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="28" viewBox="0 0 154 28" role="img" aria-label="Watch on Bilibili">
+  <rect width="154" height="28" rx="5" fill="#007fae"/>
+  <path d="M8 0h20v28H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z" fill="#00618a"/>
+  <path d="M11 7l3 3m6-3-3 3m-6 2h10a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2Z" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="m14 14 5 2.5-5 2.5z" fill="#fff"/>
+  <text x="91" y="18" text-anchor="middle" fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="11" font-weight="700">WATCH ON BILIBILI</text>
+</svg>
