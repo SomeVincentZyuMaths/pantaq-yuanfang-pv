@@ -1,0 +1,97 @@
+{
+  "albumId": 275835942,
+  "album": "愿终聚向远方",
+  "cover": {
+    "file": "local-assets/cover-official.jpg",
+    "sha256": "dcee864b80b8ebc9be60df761b7282e7bf0c89b449b13bdd128df01bb69a02b2",
+    "width": 1440,
+    "height": 1440,
+    "codec": "mjpeg"
+  },
+  "tracks": {
+    "2699614220": {
+      "no": 8,
+      "name": "神圣",
+      "audio": "f2c724b1a4a22d26423d904291d1191545c7d5ec94b3bda50bf3bff2b699ea6e",
+      "lrc": "4679457a4e6007be8b862581398ac3f7a47f25c33a0a6469cbe54421cb98c4b0",
+      "yrc": "df78f614c841f03a4541ce7874f0b7666a99b64f34605290233adc038956b3f1"
+    },
+    "2706333387": {
+      "no": 2,
+      "name": "一事无成的我们",
+      "audio": "595089cbef97b30fbb93844bc8176190e46f17267b1fbfaddf52255866b5f1e4",
+      "lrc": "193a1cba70961ab79a10b2bb3a91e2203ab38789cb3ca5bffcc6f1f9ea21757f",
+      "yrc": "1c125503521267d3bbe69a4cff14fb3bd5b1f1d06403a212424833cdc1ac3a02"
+    },
+    "2709421001": {
+      "no": 3,
+      "name": "中央广场",
+      "audio": "16b89bc7aeac92ea42ef2fb401e651ac8584fbfc13792af32b80184e139022c5",
+      "lrc": "1ceffcd328f5093dd07c6970d8cd56d9cde6b8ee4829c1eb079f5d901a0639ef",
+      "yrc": "4679c263eebd8f3b973a67cd3f52ca477c393cbdb3ba247486091578df556373"
+    },
+    "2714337868": {
+      "no": 6,
+      "name": "暧昧",
+      "audio": "d4abb28e24eb56cb2e2e31835491d288ebdb18f24c4aad69f4e7f54c5c58893d",
+      "lrc": "47b30f39f86524d93d923f83f65f0fbc9a2332c054562124932ef23ff370839d",
+      "yrc": "bdf910d3479cc0d705e78461c23f0451e42e49cea99c54a70c8f8d49639ae615"
+    },
+    "2717637495": {
+      "no": 1,
+      "name": "In-fishwarp",
+      "audio": "22ae4a761dcb7caa5655b1fc27d1f8b3f04fcdec3a2d4be8788fb3215594aafc",
+      "lrc": "735c365e9d16b985b211e19abf60699cf67d0b20f9aa7eaf39b6f8d273d64a87",
+      "yrc": null
+    },
+    "2717637540": {
+      "no": 5,
+      "name": "小地球",
+      "audio": "fe92b7e85817748c1e99f0fcb11918d37a7c17ef4d492176e08e8a5dd93acb06",
+      "lrc": "e160959eb7312860c5d551eccbe3977c60419a7f0a86147131ca0adbf57d6249",
+      "yrc": "a3f67963ec9c24d4041b4210b1e149170654d27e059cb62ee0db62c7fdcc668a"
+    },
+    "2717637570": {
+      "no": 7,
+      "name": "Green Symphony",
+      "audio": "21c6ad5fa1b16a51162eb4843b485c5baa29cf8c6d78af8f000a80e2ae019232",
+      "lrc": "3add46c6eb3ae67dc022922b9885e0707fd3aa995ac943ac85b07c271f081199",
+      "yrc": null
+    },
+    "2717637582": {
+      "no": 9,
+      "name": "我觉得冷🥶",
+      "audio": "d565cc15877ca4cd9af7a72a2af6449f22b327aac231dfdb7b418b9387d76744",
+      "lrc": "a139fac104b1f04a792e13feda8a55d9b0fa42fe7c811dca06bd193279935396",
+      "yrc": "0dce0491afc39cf595beccc96486469d2cff335ac652fae7d488cfc613eb0f87"
+    },
+    "2717637622": {
+      "no": 10,
+      "name": "虽远无处行",
+      "audio": "2bbf9df3e15574c7c25b7212becbed68f2a255536d1fcdb3d896f7c3b6d7caed",
+      "lrc": "6fd16d5e6831beb90e0d425ac5d5b523dfb5b1cde0e4c42116ef2749a96ac6aa",
+      "yrc": "e9ef454df5212023e468d451abdc9f72f6f6c0265fc45e0436736ce120adc544"
+    },
+    "2717637632": {
+      "no": 11,
+      "name": "重构",
+      "audio": "3261c8386bd7e0b9f8c75d76ddc4a1b2aab77e889a61d44642e48304ec05b57b",
+      "lrc": "eceb663d98f8fc32f124b4071c551ea2de8ca0da8e892a0d26362f44f47d7e23",
+      "yrc": "474fa179b0491dc4227c9a751ca9191684a9332d6f71a5d3462be4f3a4ba0bde"
+    },
+    "2717637655": {
+      "no": 12,
+      "name": "Out-愿终聚向远方",
+      "audio": "1568361fd3618a2d50f5624268d8ce65440cd287aa2bfd2366e642b57ee97ad2",
+      "lrc": "f54e3ffb68dc870bd32d040affdb61c445f56618844c6fc712b780907342eb10",
+      "yrc": null
+    },
+    "2717638444": {
+      "no": 4,
+      "name": "无耻混蛋",
+      "audio": "37ae7acb4e6b9206cb771daf2eade00aff0ab643acf67e5ee8f8d190fd4dad39",
+      "lrc": "56dd8390aed1204f6cb88bd3fe7699ea431041afd64bedd114c4fd9bd60252ba",
+      "yrc": "032fa27517a97587d7bd1c3f47577289da90142e5d058e957617f840f7c322f4"
+    }
+  }
+}
