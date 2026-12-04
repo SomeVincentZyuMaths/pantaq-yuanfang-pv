@@ -16,6 +16,13 @@ Panta.Q 郭曲《愿终聚向远方》的非官方竖屏全专辑歌词 PV 制�
 
 两支视频均为 1080×1920、60 fps。频谱是 16 Hz–23.5 kHz 的 100 个对数频带；P2 在手记展开后把频谱移到小封面右侧，正文和歌词各自保留阅读空间。
 
+## 外挂歌词字幕 · SRT
+
+- [P1 两分钟样片字幕（24 条）](subtitles/P1-preview-v5.4.1.srt)：按实际试听剪辑和画面分句对齐。
+- [P2 全专辑字幕（349 条）](subtitles/P2-full-album-v5.4.1.srt)：按完整视频的 12 章和源 YRC 时码对齐。
+
+两份只包含歌词，不含手记或制作署名。器乐段没有歌词时留空；少数由来源把字均匀拖入长间奏的行，只短暂显示。字幕可独立导入播放器或剪辑软件，无需重编码视频。准备好 `music/album.json`、YRC 和两支 V5.4.1 成片后，在项目根目录运行 `python scripts/v5.4.1/make_srt.py` 即可复现（需要 `ffprobe`）。
+
 ## 成片实帧
 
 下图都截自 **P2 完整版**。12 首按专辑顺序展示，每组从左到右看，再往下读下一组。每格底部是该帧在正片中的时间码。
@@ -70,4 +77,4 @@ Panta.Q 郭曲《愿终聚向远方》的非官方竖屏全专辑歌词 PV 制�
 - **生成视频：** Python 依赖见 [`scripts/requirements.txt`](scripts/requirements.txt)。各版渲染参数、输入与输出见 [V5.1](scripts/v5.1/README-v5.1.md)、[V5.2](scripts/v5.2/README-v5.2.md)、[V5.3](scripts/v5.3/README-v5.3.md)、[V5.4.1 P2](scripts/v5.4.1/README-P2.md)。V5.4.1 的 P1 使用 [`spectrum.cjs`](scripts/v5.4.1/spectrum.cjs)，P2 使用 [`p2_full.py`](scripts/v5.4.1/p2_full.py)，封面使用 [`release_cover.py`](scripts/v5.4.1/release_cover.py)。
 - **与原版一致的重渲染**需要另备 `local-assets/` 中的插图和字体、`music/专辑简介.txt` 原文，以及脚本所需的早期中间成片和阅读时间表；只克隆仓库不会获得这些文件。核心渲染依赖 FFmpeg、Python 图像库及相关版本所列的 OpenGL/NVENC 环境。
 
-Git 跟踪源代码、脚本、配置、文档和少量 README 配图；原始曲目、歌词文件、制作素材和成片均单独管理。歌曲、歌词、手记与官方封面的相关权利归原权利人，本仓库不授予这些素材的二次使用许可。
+Git 跟踪源代码、脚本、配置、文档、少量 README 配图与两份成片字幕；原始曲目、原始 LRC/YRC、制作素材和成片均单独管理。歌曲、歌词、手记与官方封面的相关权利归原权利人，本仓库不授予这些素材的二次使用许可。

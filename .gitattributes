@@ -12,3 +12,6 @@
 *.[mM][dD] text eol=lf linguist-language=Markdown linguist-detectable=true linguist-documentation=false linguist-vendored=false linguist-generated=false
 *.[mM][aA][rR][kK][dD][oO][wW][nN] text eol=lf linguist-language=Markdown linguist-detectable=true linguist-documentation=false linguist-vendored=false linguist-generated=false
 [rR][eE][aA][dD][mM][eE] text eol=lf linguist-language=Markdown linguist-detectable=true linguist-documentation=false linguist-vendored=false linguist-generated=false
+
+# Include external SubRip subtitles in GitHub language statistics.
+*.[sS][rR][tT] text eol=crlf linguist-language=SubRip-Text linguist-detectable -linguist-documentation -linguist-vendored -linguist-generated
